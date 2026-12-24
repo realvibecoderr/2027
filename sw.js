@@ -1,5 +1,5 @@
 // Offline-Speicher für den Masterplan. Bei Änderungen an der Seite die Versionsnummer erhöhen.
-const CACHE = 'masterplan-v1';
+const CACHE = 'masterplan-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {

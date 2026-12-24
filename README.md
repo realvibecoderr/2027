@@ -2,6 +2,11 @@
 
 Ein persönlicher Lebensplaner für 2027: Vision Boards, Gewohnheiten mit Serien, tägliches Versprechen, Frosch und Top 3, Wasser- und Energie-Check-in, Fokus-Timer, 2-Minuten-Visualisierung, Ziele mit Meilensteinen, Wochenauswertung und Journal.
 
+Dazu kommen drei Bereiche:
+- **Geld:** Einnahmen und Ausgaben pro Monat, Kategorien mit Budgets, Sparziel, 6-Monats-Verlauf. Kooperations-Einnahmen zählen automatisch auf das Geld-Ziel.
+- **Mental:** täglicher Check-in (Stimmung, Stress, Schlaf, Gefühle), was dir guttut, 14-Tage-Verlauf, Muster, Box-Atmung, Frühwarnsystem und Hilfe-Nummern.
+- **Beziehung:** Tage zusammen, Jahrestag, wöchentlicher Beziehungs-Puls, gemeinsame Momente, Ideen, Gesprächsfragen und gemeinsame Ziele.
+
 ## Web-App
 
 **Live:** https://realvibecoderr.github.io/2027/
