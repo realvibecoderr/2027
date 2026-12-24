@@ -4,8 +4,9 @@ Ein persönlicher Lebensplaner für 2027: Vision Boards, Gewohnheiten mit Serien
 
 Dazu kommen drei Bereiche:
 - **Geld:** Einnahmen und Ausgaben pro Monat, Kategorien mit Budgets, Sparziel, 6-Monats-Verlauf. Kooperations-Einnahmen zählen automatisch auf das Geld-Ziel.
-- **Mental:** täglicher Check-in (Stimmung, Stress, Schlaf, Gefühle), was dir guttut, 14-Tage-Verlauf, Muster, Box-Atmung, Frühwarnsystem und Hilfe-Nummern.
-- **Beziehung:** Tage zusammen, Jahrestag, wöchentlicher Beziehungs-Puls, gemeinsame Momente, Ideen, Gesprächsfragen und gemeinsame Ziele.
+- **Mental:** täglicher Check-in (Stimmung, Stress, Schlaf, Gefühle), Hilfe bei Depression mit Aktivitäten-Plan, Mini-Plan für schwere Tage, Gedanken-Check und Selbst-Check (PHQ-2), 14-Tage-Verlauf, Muster, Box-Atmung, Frühwarnsystem und Wege zu Hilfe.
+- **Beziehung:** Konflikt-Navigator mit Ich-Botschaft, Themen-Verlauf, Regeln für faires Streiten, Beziehungsgespräch der Woche, Frage des Tages, Tage zusammen, Beziehungs-Puls, gemeinsame Momente und Ziele.
+- **Jeden Tag neu:** eine neue Idee für dich und eine für euch beide, mit Serie und Verlauf.
 
 ## Web-App
 
